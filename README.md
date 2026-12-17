@@ -1,6 +1,6 @@
 # AoE2 Lobby Inspector
 
-**Version 10.0.4** | Windows companion application for **Age of Empires II: Definitive Edition**.
+**Version 10.0.5** | Windows companion application for **Age of Empires II: Definitive Edition**.
 
 Inspect multiplayer lobbies, recognise players, and keep track of friends from a compact, dockable window.
 
